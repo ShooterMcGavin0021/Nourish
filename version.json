@@ -1,9 +1,10 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "3dbde9199d61aee0bb3f46a08b19434dfff97753ee5625603c837fe5ff0371ee",
-    "app.js": "444bb243ae98fe4693d651eab5bc761f582aacb39d52d669a2cb3f5d2d21d35c",
+    "HOUSEHOLD-SETUP.md": "204ef712e5ff8938663d45e6a24da815b68083161cebef0f1050dc49d1c44c12",
+    "README.md": "56a06884250dbc9dfa4a9e0a208d7804acfc04867bc04376679c67acb6df91bb",
+    "app.js": "5f81f872da55d104b83f41616c0e801d0a16962f510fbec18f12261c4c9e5be9",
     "appearance.js": "c63cd7a58c2cc54dafa1dc6f71121ef317a755b4fe0b5f461b5202865084e89a",
     "data.js": "0fead285d53ed920000f7a0ea27ea1373b6e0f7f5a41e265591cf4ed453dddbf",
     "fitness.js": "6b5ab96c7f2d60a694a7717f5b440fe102ab5031ad6d5b0dfe25b5a289454270",
@@ -64,15 +65,17 @@
     "gym-shoulder.jpg": "114c2a3e68db166f506a9ace2a977c5db275f827af40f7341c63ce79e849e6bb",
     "gym-triceps.jpg": "d5b8ef211006a54ad4d71646a2ee8c22e22d7b91b9de893d2d1bcdf2c6498a16",
     "gym-walk.jpg": "e4781efeefcc6bb24041653ce3f60cd85e88ed5c98ec778db7611ee634dcc2a2",
+    "household.js": "3b678583860e4c3ee68515a5b43cd6c7a00fe6b7c3026c581ea7f4833d12f767",
+    "household.sql": "ae4edf9592e23245b488558335f77fbe811350491d8006ab7629d45ecf1e0801",
     "icon-192.png": "9b3981c905c833f5688c89c4a402333e49dc01138424db2507b2d8ab2ea0e0e1",
     "icon-512.png": "41861167a2f1f08545104597bdeca07c79d98cf2d92d0d2ee85d0bbb1dbdc522",
-    "index.html": "131b475b8071cb744448962cdc162de26952eb9aaf48f5cccf05fe8fa3810831",
-    "maintenance.js": "049206990975fc5981aaa1ec1bcd3092d51238e05fdcb5923a3d8e79349a8beb",
+    "index.html": "48b40fbcc3053e9d9563485bd46ec3e855ee2bc812f932faf03c88cec7fa304e",
+    "maintenance.js": "9fb7ac09f70e98fd5d95c02da2029a8d5513e642237dc47d6d6aea79e80c02aa",
     "manifest.webmanifest": "d790412638db3840d17f4f4fede400f2205a9c7f8e8879d5d0da6d74bb81f283",
     "menu.js": "b170945eec0b7e62787045bbd06401e8b2a05b2472e05ca90faa2d6471a52e90",
     "shopping.js": "a18ff65f73afa64a998ff89dbe4fa57c98481cbac7441120860f5c7b6c1e26cf",
     "style.css": "b5e5aff9c0035cb4c154e4624e09f6bf9fa3921b9a88e376d1ee1b7812fa586e",
-    "sw.js": "82493b6eb60c7cf8ceee1aa997926084d9e45dcc3bc8e091a0ef7d14f3d0394e",
+    "sw.js": "881b3b9f6c6e3516e19a36a152995845c4eb1c43e5ac2586d1b71b378002db25",
     "wellness.js": "220ccffa11fdba2d1f2c07d413471de4a9ab026adc9a34d85cdf2355bcc65430"
   }
 }

@@ -1,3 +1,7 @@
+# NOURISH v0.6.0 — Household Sync Preview
+
+See [HOUSEHOLD-SETUP.md](HOUSEHOLD-SETUP.md) for optional backend setup. The app still works locally without a backend. The included `household.sql` is a one-time Supabase setup script, not a credential. The shared fields exclude wellness vaults, workout history, personal hydration and photos. Manual sync uses revision checking, not automatic merge. Use sample data pending live testing and security review.
+
 # NOURISH v0.3.1 — Fitness Visual Guide
 
 A local-first PWA prototype. Upload the extracted files to the existing GitHub Pages repository root and commit to `main`. No build step. Keep `index.html`, `style.css`, `app.js`, `menu.js`, `data.js`, `sw.js`, `manifest.webmanifest`, icons and `.nojekyll` together. Reopen the Pages URL after deployment; refresh if the old service worker still controls a tab. The new service worker replaces the previous cache. Existing browser-local v0.1 data uses the same localStorage key; keep the same origin and browser, and don't clear website data to update. Different installations/browsers may have separate data.
