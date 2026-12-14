@@ -1,15 +1,16 @@
-# NOURISH v0.1.0 — Foundation
+# NOURISH v0.2.0 — Nutrition edition
 
-A static, local-first PWA foundation. No dependencies or build step. No real personal records, names, keys or account credentials are included. This is a public demo, not a medical device or secure record system. Use sample data only until authentication and data access policies are in place.
+A local-first PWA prototype. Upload the extracted files to the existing GitHub Pages repository root and commit to `main`. No build step. Keep `index.html`, `style.css`, `app.js`, `menu.js`, `data.js`, `sw.js`, `manifest.webmanifest`, icons and `.nojekyll` together. Reopen the Pages URL after deployment; refresh if the old service worker still controls a tab. The new service worker replaces the previous cache. Existing browser-local v0.1 data uses the same localStorage key; keep the same origin and browser, and don't clear website data to update. Different installations/browsers may have separate data.
 
-## Deploy
-1. Create a NEW repository named `nourish` (public for free GitHub Pages).
-2. Upload the extracted files directly at the repository root, not the zip itself or its enclosing folder.
-3. Commit to `main`. Settings → Pages → Deploy from a branch → main → / (root) → Save.
-4. Open the Pages URL. On iPhone or iPad, use Safari Share → Add to Home Screen. The service worker requires HTTPS or localhost.
+## Included
+- Responsive theme with light/dark toggle, perpetual month calendar, per-date meal swaps and completion.
+- 47 recipes and sauces (including leftover/freezer meal), original portion notes, local illustrations and optional user-selected meal photo imports. Illustrations are not photographs.
+- Ingredient-level search links for five retailers, manual package price and size comparisons, editable draft grocery list and 131 weekly reference rows. Unit comparisons are valid only across compatible units. Historical list estimates are not current quotes. No automated exact-product lookup or cart addition.
+- Bottled water inventory, receiving cases, monthly case calculations and local water tracker.
+- Existing sample-only BMI and BP calculators; fitness is a placeholder.
 
-## Implemented
-Perpetual calendar, 31-day default menu, per-date meal edits, manual grocery list, editable basket prices, retailer search links, bottled-water logging, BMI and BP calculators (no persistence for weight or BP), install manifest and offline shell. Local preferences, grocery list, edits and water counts persist per browser only. No shared sync or authentication. ALDI link is the retailer homepage. All other links are retailer searches, not exact products or verified prices. No actual supplement guidance, workout prescriptions or licensed media yet.
+## Important limits
+Public repository: no real names, private records, keys or credentials. This version has no authentication, server or household sync; do not enter personal health data. Recipes contain generic Member A/B options; confirm allergy labels, portions and medical requirements independently. Calorie values are prior planning estimates, not recalculated from verified ingredient labels. No personal medical prescriptions or supplement recommendations. Photo imports are compressed to local browser storage and never uploaded by this code. Browser storage may be cleared by the OS or user. Do not use for sensitive images. Pricing is manual and retailer links may lead to search or home pages; checkout is manual. No live retailer API or Apple Health connection.
 
 ## Next
-Secure household accounts with tested access policies; private health entries and reports; recipes and licensed food/exercise photos; workout plans and logging; price APIs and product matching; Apple Shortcuts integration. Never put private records or service credentials into the public repository. If you modify cached assets, change the service worker CACHE version.
+Secure household synchronization, licensed meal photos, verified nutrition and pricing data, individual illustrated exercise programs, health history and supplement tracking. Never commit personal medical information, tokens, or API secrets.
