@@ -1,4 +1,4 @@
-# NOURISH v0.2.0 — Nutrition edition
+# NOURISH v0.2.1 — Maintenance edition
 
 A local-first PWA prototype. Upload the extracted files to the existing GitHub Pages repository root and commit to `main`. No build step. Keep `index.html`, `style.css`, `app.js`, `menu.js`, `data.js`, `sw.js`, `manifest.webmanifest`, icons and `.nojekyll` together. Reopen the Pages URL after deployment; refresh if the old service worker still controls a tab. The new service worker replaces the previous cache. Existing browser-local v0.1 data uses the same localStorage key; keep the same origin and browser, and don't clear website data to update. Different installations/browsers may have separate data.
 
@@ -14,3 +14,6 @@ Public repository: no real names, private records, keys or credentials. This ver
 
 ## Next
 Secure household synchronization, licensed meal photos, verified nutrition and pricing data, individual illustrated exercise programs, health history and supplement tracking. Never commit personal medical information, tokens, or API secrets.
+
+## Maintenance
+The gear in the header opens Maintenance & Updates. Check for Updates reads the public version.json without using the offline cache. Update Now requests a service-worker refresh and reloads the app, leaving the existing localStorage key intact. Export Backup downloads unencrypted local data; never commit this file. Restore replaces this device's current data after validation and confirmation. Extract Current verifies SHA-256 hashes of the matching published release before creating a source-only ZIP; no private local data is included. It requires HTTPS and an internet connection. It does not retrieve older releases after the public version changes. Every future release must increment the version in maintenance.js, index.html and sw.js and regenerate version.json hashes. Hidden .nojekyll is optional and is not extracted by the app. If deployment is in progress, retry after the files match. No photos were added in this maintenance-only release.
