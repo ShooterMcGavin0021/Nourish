@@ -1,7 +1,8 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "files": {
-    "README.md": "785837ce6e3914c5ae36334f2d3dd16527f0fbb0f580a85bcefd3e16202f0668",
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "README.md": "3dbde9199d61aee0bb3f46a08b19434dfff97753ee5625603c837fe5ff0371ee",
     "app.js": "444bb243ae98fe4693d651eab5bc761f582aacb39d52d669a2cb3f5d2d21d35c",
     "appearance.js": "c63cd7a58c2cc54dafa1dc6f71121ef317a755b4fe0b5f461b5202865084e89a",
     "data.js": "0fead285d53ed920000f7a0ea27ea1373b6e0f7f5a41e265591cf4ed453dddbf",
@@ -65,12 +66,13 @@
     "gym-walk.jpg": "e4781efeefcc6bb24041653ce3f60cd85e88ed5c98ec778db7611ee634dcc2a2",
     "icon-192.png": "9b3981c905c833f5688c89c4a402333e49dc01138424db2507b2d8ab2ea0e0e1",
     "icon-512.png": "41861167a2f1f08545104597bdeca07c79d98cf2d92d0d2ee85d0bbb1dbdc522",
-    "index.html": "6ac6e80110beb67739b370aae38ece42784487b265400b3f8995cbffa9f71ffa",
-    "maintenance.js": "f5138a2401d77d47051bb7cb155c7b35277b9737c02697151892e99401e16f57",
+    "index.html": "131b475b8071cb744448962cdc162de26952eb9aaf48f5cccf05fe8fa3810831",
+    "maintenance.js": "049206990975fc5981aaa1ec1bcd3092d51238e05fdcb5923a3d8e79349a8beb",
     "manifest.webmanifest": "d790412638db3840d17f4f4fede400f2205a9c7f8e8879d5d0da6d74bb81f283",
-    "menu.js": "7b447988414e6d36d9e8aa932a3e375d4de98be83c2b50ef4c5ce3823ae8ec74",
-    "style.css": "349aa442352e2f79282d7f74c54dfc57038203e489086b183efb8150242e7af1",
-    "sw.js": "be75da6528dd966e61df56ff72da39733b7f239870277dc29350ff55a8a1456d",
+    "menu.js": "b170945eec0b7e62787045bbd06401e8b2a05b2472e05ca90faa2d6471a52e90",
+    "shopping.js": "a18ff65f73afa64a998ff89dbe4fa57c98481cbac7441120860f5c7b6c1e26cf",
+    "style.css": "b5e5aff9c0035cb4c154e4624e09f6bf9fa3921b9a88e376d1ee1b7812fa586e",
+    "sw.js": "82493b6eb60c7cf8ceee1aa997926084d9e45dcc3bc8e091a0ef7d14f3d0394e",
     "wellness.js": "220ccffa11fdba2d1f2c07d413471de4a9ab026adc9a34d85cdf2355bcc65430"
   }
 }
