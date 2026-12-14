@@ -1,3 +1,7 @@
+# NOURISH v0.7.0 — Apple Integration
+
+See [APPLE-SETUP.md](APPLE-SETUP.md) for launcher, quick actions, calendar export, optional Apple Health Shortcut and manual snapshot import. No native HealthKit access or background sync. Health imports require explicit review and vault save. Use sample data pending security review.
+
 # NOURISH v0.6.0 — Household Sync Preview
 
 See [HOUSEHOLD-SETUP.md](HOUSEHOLD-SETUP.md) for optional backend setup. The app still works locally without a backend. The included `household.sql` is a one-time Supabase setup script, not a credential. The shared fields exclude wellness vaults, workout history, personal hydration and photos. Manual sync uses revision checking, not automatic merge. Use sample data pending live testing and security review.

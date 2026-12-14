@@ -1,0 +1,29 @@
+#define name NOURISH
+#define color green
+#define glyph apple
+#include 'actions/web'
+
+menu "NOURISH | Health · Home · Together" {
+    item "Dashboard":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#home")
+    item "Today's meals":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#today")
+    item "Tonight's recipe":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#tonight")
+    item "Daily briefing":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#briefing")
+    item "Today's workout":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#fitness-today")
+    item "Log a bottle of water":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#quick-water")
+    item "Add grocery":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#quick-grocery")
+    item "Shopping Center":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#shop")
+    item "Health Center":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#health")
+    item "Household":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#household")
+    item "Apple integration":
+        openURL("https://shootermcgavin0021.github.io/Nourish/#apple")
+}
