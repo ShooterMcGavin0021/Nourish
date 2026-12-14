@@ -1,10 +1,10 @@
-# NOURISH v0.2.5 — Expanded Food Imagery
+# NOURISH v0.2.6 — Complete Recipe Imagery
 
 A local-first PWA prototype. Upload the extracted files to the existing GitHub Pages repository root and commit to `main`. No build step. Keep `index.html`, `style.css`, `app.js`, `menu.js`, `data.js`, `sw.js`, `manifest.webmanifest`, icons and `.nojekyll` together. Reopen the Pages URL after deployment; refresh if the old service worker still controls a tab. The new service worker replaces the previous cache. Existing browser-local v0.1 data uses the same localStorage key; keep the same origin and browser, and don't clear website data to update. Different installations/browsers may have separate data.
 
 ## Included
 - Responsive theme with light/dark toggle, perpetual month calendar, per-date meal swaps and completion.
-- 47 recipes and sauces (including leftover/freezer meal), original portion notes, 32 recipe-specific AI-generated food images, original illustrations for the other 15 entries, and optional user-selected meal photo imports. The generated images are serving suggestions and not verified depictions of exact ingredients, allergy safety, or portions. The breakfast muffin depicts the egg option, not the egg-free alternative.
+- 47 recipes and sauces (including leftover/freezer meal), original portion notes, 47 recipe-specific AI-generated food images, and optional user-selected meal photo imports. The generated images are serving suggestions and not verified depictions of exact ingredients, allergy safety, or portions. The breakfast muffin depicts the egg option, not the egg-free alternative.
 - Ingredient-level search links for five retailers, manual package price and size comparisons, editable draft grocery list and 131 weekly reference rows. Unit comparisons are valid only across compatible units. Historical list estimates are not current quotes. No automated exact-product lookup or cart addition.
 - Bottled water inventory, receiving cases, monthly case calculations and local water tracker.
 - Existing sample-only BMI and BP calculators; fitness is a placeholder.
@@ -31,3 +31,8 @@ All 47 recipes now have individual preparation/cook time estimates, equipment, s
 - Adds 16 original AI-generated serving suggestions for S5–S12 and D1–D8. All breakfasts, lunches and snacks now have imagery, plus eight dinners. The remaining 11 dinner entries and four sauces retain illustrations. Images are not evidence of exact portion size, food safety, or allergen content; alternative proteins and egg-free versions may not be pictured. Leftover images are illustrative examples.
 - All 47 recipe guides, local storage key, maintenance controls, 14 appearance options, and responsive layouts are unchanged. Personal photo overrides still take priority.
 - Adds 16 root-level JPEG files, updates offline precache and release hashes. Upload all files at repository root.
+
+## v0.2.6 — Complete Recipe Imagery
+- Adds the remaining 11 dinner entries and four homemade sauce images, for 47/47 recipe entries. All are AI-generated serving suggestions rather than verified photographs of the exact recipes, portions or allergen-safe preparation. Alternative proteins and leftover meals may look different. Personal images still override the included assets.
+- Keeps guided cooking, themes, adaptive layouts, local storage key, shopping and maintenance behavior unchanged. Updated service worker cache and public release hashes include all 47 JPEGs.
+- Upload all extracted files directly to the existing repository root. Fitness remains a placeholder pending a separate training release.
