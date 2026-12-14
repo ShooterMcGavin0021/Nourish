@@ -20,3 +20,9 @@ The gear in the header opens Maintenance & Updates. Check for Updates reads the 
 
 ## Guided cooking
 All 47 recipes now have individual preparation/cook time estimates, equipment, settings, doneness checks, ordered instructions, interactive session-only step checklists, and storage guidance. Recipe portions with previously unspecified quantities have practical starting amounts; nutrition estimates have not been recalculated. Follow actual appliance/package directions and verify temperature with a food thermometer. Reference: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures and https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely. Existing 16 generated images and 31 illustrations remain unchanged.
+
+## v0.2.4 — Appearance & Adaptive Layout
+- 12 named palettes, Follow Device, and a custom background/text/accent palette with contrast validation; the palette button in the header opens Appearance. Themes persist locally; old dark/light preferences still work. Backups support the new palette settings.
+- Bottom navigation in compact windows; compact sidebar from 700 CSS pixels; full sidebar and split calendar/menu preview from 1050 pixels. Recipe workspace is side-by-side when space permits. Layout responds to actual window width, including iPad multitasking.
+- Retains all 47 guided recipes, 16 generated food photos, manual pricing and local data; no new dish images, health persistence, live carts or household synchronization in this release. Browser previews do not replace physical iOS/iPadOS tests.
+- Upload all extracted files at repository root, including new appearance.js. Service worker cache and version manifest updated. Keep a private backup before updating.

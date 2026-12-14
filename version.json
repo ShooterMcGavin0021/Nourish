@@ -1,8 +1,9 @@
 {
-  "version": "0.2.3",
+  "version": "0.2.4",
   "files": {
-    "README.md": "2959f691556cc0cd005598082f5d7027d407ce95a4ea4daab44ea0c9c879750d",
-    "app.js": "28bb7ef2d2bca155aefcdb7b228947744207a4a5d84773362efa07d8ed86242c",
+    "README.md": "14c530f01570e8e746e5d675eefee4bdaa8b7424c6d37dc4ed59f76a0c531273",
+    "app.js": "55fc28f9749c44ae08561451fa6185c7bcb33032cc02566dec2d3d5115695586",
+    "appearance.js": "c63cd7a58c2cc54dafa1dc6f71121ef317a755b4fe0b5f461b5202865084e89a",
     "data.js": "0fead285d53ed920000f7a0ea27ea1373b6e0f7f5a41e265591cf4ed453dddbf",
     "food-B1.jpg": "57e2cbddd46b667b381e0b2878125821d5eefd1cd704577e3a50824cf34d9f72",
     "food-B2.jpg": "743e3276fccd0de571d40fcbc9716f305ab156b9411175fd09efd5bb18298b8a",
@@ -22,11 +23,11 @@
     "food-S4.jpg": "390551a3a1ce5d97b254d01f698bb01c78102e2c0c7d2141ac0fb9ef3d3482eb",
     "icon-192.png": "9b3981c905c833f5688c89c4a402333e49dc01138424db2507b2d8ab2ea0e0e1",
     "icon-512.png": "41861167a2f1f08545104597bdeca07c79d98cf2d92d0d2ee85d0bbb1dbdc522",
-    "index.html": "a8bbf7b08c60de220957606caee0d87658afe0993b328d0d345cbe287b141ed1",
-    "maintenance.js": "79bda9a87fa46c9ed740c5607388dc6b58375dad7f1c09618dad541324d68b79",
+    "index.html": "389650d87b7903ee0e01e911909dcc075f7349f88cf9f8d419687d5401e3d258",
+    "maintenance.js": "1b8cff8add0cee3ea372ab9342ff7a39eff625fa7e5370cc3f67f2b8e9636ced",
     "manifest.webmanifest": "d790412638db3840d17f4f4fede400f2205a9c7f8e8879d5d0da6d74bb81f283",
     "menu.js": "7b447988414e6d36d9e8aa932a3e375d4de98be83c2b50ef4c5ce3823ae8ec74",
-    "style.css": "7a2358ea5d966a6875c35cf1d9b62b14e41beb6b8a0a5a29f43db728c34808cd",
-    "sw.js": "c86e8f040d60a218ade23c12fe4ed19de0709533ad565848c40d30f8ae78b820"
+    "style.css": "124c30741f4d76e3acf9ab13e9d3f03cd8ce21bbd2cf03ee6d9833bcd5c781d6",
+    "sw.js": "35ee950d6623cb4e37f276f34caa35f11f414bff46fc434fa65ca13688699468"
   }
 }
