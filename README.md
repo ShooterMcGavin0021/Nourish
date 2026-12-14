@@ -1,4 +1,4 @@
-# NOURISH v0.3.0 — Fitness Center
+# NOURISH v0.3.1 — Fitness Visual Guide
 
 A local-first PWA prototype. Upload the extracted files to the existing GitHub Pages repository root and commit to `main`. No build step. Keep `index.html`, `style.css`, `app.js`, `menu.js`, `data.js`, `sw.js`, `manifest.webmanifest`, icons and `.nojekyll` together. Reopen the Pages URL after deployment; refresh if the old service worker still controls a tab. The new service worker replaces the previous cache. Existing browser-local v0.1 data uses the same localStorage key; keep the same origin and browser, and don't clear website data to update. Different installations/browsers may have separate data.
 
@@ -42,3 +42,8 @@ All 47 recipes now have individual preparation/cook time estimates, equipment, s
 - Ten original two-position schematic exercise guides, setup cues, common errors, reference links and guided/compact modes. Schematic diagrams are not verified photographs or exact machine instructions. Gym model, personal fitness details and medical clearance are not known. Ask gym staff to demonstrate the actual machine and confirm exercise restrictions with a clinician/physical therapist before training. No automatic weight progression or medical claims.
 - Fitness state is added to the existing localStorage key and included in the validated private backup. No names or medical history are shipped in public code. Local profiles are NOT authenticated; do not record private information until secure accounts are in place. Timer is a foreground browser feature, not a guaranteed background alert. No Apple Health integration.
 - Existing recipes, 47 food images, appearance options, shopping and maintenance are preserved. Upload all root files including new fitness.js. No external assets required for diagrams. Reference sources: ACE exercise library, Mayo Clinic technique/video collection, AAOS hip osteoarthritis guidance (linked in the app).
+
+## v0.3.1 — Fitness Visual Guide
+- Adds ten locally bundled AI-generated equipment identification examples to the exercise library and scheduled workout headers, with explicit limitations. Retains the existing 20 schematic movement positions and professional references. Images are not actual gym equipment photos, exact machine instructions, or clinically verified form demonstrations.
+- Adds a beginner first-visit guide, muscle descriptions, setup cues, alternatives for unavailable equipment, and updated professional reference links. Use machine placards and staff instruction; personal orthopedic and cardiovascular clearance is still necessary. Both profiles remain unscheduled by default.
+- No changes to local state structure or health-data handling. Training history, food images, recipes, themes, pricing and maintenance preserved. New images precached and included in Extract Current. No cloud sync or Apple Health integration.

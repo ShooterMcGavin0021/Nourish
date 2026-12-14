@@ -1,7 +1,7 @@
 'use strict';
 // Maintenance operations never upload household state. The release ZIP includes only public, hash-verified assets.
 (()=>{
-const VERSION='0.3.0', enc=new TextEncoder();
+const VERSION='0.3.1', enc=new TextEncoder();
 const plain=x=>x!==null&&typeof x==='object'&&!Array.isArray(x)&&Object.getPrototypeOf(x)===Object.prototype;
 const bad=k=>['__proto__','constructor','prototype'].includes(k);
 const map=(x,fn)=>plain(x)&&Object.entries(x).every(([k,v])=>!bad(k)&&fn(v,k));
