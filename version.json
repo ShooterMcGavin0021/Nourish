@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "APPLE-SETUP.md": "f39579a206028f153fa67758b520e0b00c0e1b7229705ef921b96340c115c96d",
@@ -8,6 +8,9 @@
     "README.md": "5bbd0fbb53d54fc78d6e708641b1d9ee0729a0a5e50fdac2b79ea7e8315b4502",
     "app.js": "0619b6a6ffd39565f6bf2e29135adecdf7c519c4b5ea1baf8c5cc3bdaede6646",
     "appearance.js": "c63cd7a58c2cc54dafa1dc6f71121ef317a755b4fe0b5f461b5202865084e89a",
+    "apple-touch-icon-neon-152.png": "0879bf9857ffd76ffb85e1a4bf13e847297a5fb3b2b44c89235f8a6fd5d43aac",
+    "apple-touch-icon-neon-167.png": "b982252acd46c329a18f694a95f04457812356316597a53a0c6d4f93eda1a0df",
+    "apple-touch-icon-neon-180.png": "a1a5165ade16c633625fc630c4987316ed8895b5315b73cd38830b98ffbcc864",
     "apple.js": "b4c5a0acf6085bf7955b3a9d286eadf766e7fb5c0b13e5ac9ae969e74a971cc5",
     "data.js": "0fead285d53ed920000f7a0ea27ea1373b6e0f7f5a41e265591cf4ed453dddbf",
     "fitness.js": "6b5ab96c7f2d60a694a7717f5b440fe102ab5031ad6d5b0dfe25b5a289454270",
@@ -70,15 +73,16 @@
     "gym-walk.jpg": "e4781efeefcc6bb24041653ce3f60cd85e88ed5c98ec778db7611ee634dcc2a2",
     "household.js": "3b678583860e4c3ee68515a5b43cd6c7a00fe6b7c3026c581ea7f4833d12f767",
     "household.sql": "ae4edf9592e23245b488558335f77fbe811350491d8006ab7629d45ecf1e0801",
-    "icon-192.png": "9b3981c905c833f5688c89c4a402333e49dc01138424db2507b2d8ab2ea0e0e1",
-    "icon-512.png": "41861167a2f1f08545104597bdeca07c79d98cf2d92d0d2ee85d0bbb1dbdc522",
-    "index.html": "760d16a101eab2ddd33f6bdb6e906911be022f37dcca35c963e567b0fb2a9aee",
-    "maintenance.js": "13af30221ae0c5e45d21a72a84615b1b851649de4e1e543bee348112e26f354e",
-    "manifest.webmanifest": "d790412638db3840d17f4f4fede400f2205a9c7f8e8879d5d0da6d74bb81f283",
+    "icon-192.png": "82c378f6cc070e58cf9d5e92507e76e241738fa82f9e544482e9684b48b2dee1",
+    "icon-512.png": "9a2b0748652377b9cd582746d40d1aae4a8d8a0a748e6e5b4441f87a69e2b454",
+    "index.html": "b2746936d91d24704918bcd8167a4ecdc93507b21af754f8b6f4ca5bdb165a88",
+    "maintenance.js": "d11fd7039cf1e5041965306b6e34dc1c1544826aa30c8b8acaef06bff1a4c9e5",
+    "manifest.webmanifest": "82f3aed3fe812f5a459c130fe0efa06f102131a4c68e3fc8e5e0375c63a6b9d0",
     "menu.js": "b170945eec0b7e62787045bbd06401e8b2a05b2472e05ca90faa2d6471a52e90",
+    "neon-32.png": "380312d8fc427095d5e92a155dff6161762e969c617db794a2f41c9660ec48b2",
     "shopping.js": "a18ff65f73afa64a998ff89dbe4fa57c98481cbac7441120860f5c7b6c1e26cf",
     "style.css": "6f0036ec2290128a16f129d1f8f6e127631b58d58f4db62a6da13479cc8e3505",
-    "sw.js": "b8b5cf3be9998368715f28b9eaafb0e7a13147b2b248fc42bbca0f6ddcff8792",
+    "sw.js": "3977d78434c82f36ddde1d5c53fccb61797337c70040f33b2730aa396282e4ef",
     "wellness.js": "773d182a5473d4604ac75975a4c7a68ec4dfa3c1ae0232232bd3bd5344dbca4e"
   }
 }
